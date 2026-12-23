@@ -1,0 +1,6 @@
+codigo,nombre,lat,lon,fuente_coordenadas,precision
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",14.627,-90.577,"Mapa de los boletines del MARN",aproximada
+I21,"INTECAP zona 21",14.545,-90.536,"Mapa de los boletines del MARN",aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",14.642,-90.512,"Mapa de los boletines del MARN",aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",14.503,-90.615,"Mapa de los boletines del MARN",aproximada
+URL,"Universidad Rafael Landívar, zona 16",14.596,-90.486,"Mapa de los boletines del MARN",aproximada

@@ -1,0 +1,31 @@
+codigo,nombre,radio_m,mapa,pct_urbano,pct_vegetacion,pct_Árboles,pct_Arbustos y pastizal,pct_Cultivos,pct_Urbano,pct_Suelo desnudo,pct_Agua y humedal,ndvi_medio,pct_ndvi_mayor_umbral,fraccion_valida,circulo_completo,precision_coordenadas
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",500,U-Net,65.52,34.48,28.9,5.57,0.0,65.52,0.0,0.0,0.32,35.36,1.0,True,aproximada
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",500,WorldCover,65.84,34.12,29.29,4.83,0.0,65.84,0.04,0.0,0.32,35.36,1.0,True,aproximada
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",1000,U-Net,68.56,31.36,27.14,3.51,0.71,68.56,0.08,0.0,0.32,33.66,1.0,True,aproximada
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",1000,WorldCover,68.1,31.75,27.97,3.11,0.66,68.1,0.15,0.0,0.32,33.66,1.0,True,aproximada
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",2000,U-Net,67.45,32.43,26.34,5.25,0.84,67.45,0.12,0.0,0.33,34.88,1.0,True,aproximada
+LAM,"Laboratorio de Calidad del Agua, Calzada Roosevelt",2000,WorldCover,66.64,33.2,27.65,4.66,0.9,66.64,0.16,0.0,0.33,34.88,1.0,True,aproximada
+I21,INTECAP zona 21,500,U-Net,44.64,53.71,41.6,10.79,1.32,44.64,1.65,0.0,0.42,53.65,1.0,True,aproximada
+I21,INTECAP zona 21,500,WorldCover,40.41,58.06,48.78,8.49,0.79,40.41,1.53,0.0,0.42,53.65,1.0,True,aproximada
+I21,INTECAP zona 21,1000,U-Net,53.22,44.68,33.8,8.13,2.75,53.22,2.09,0.0,0.37,43.41,1.0,True,aproximada
+I21,INTECAP zona 21,1000,WorldCover,51.45,47.39,38.53,6.29,2.57,51.45,1.16,0.0,0.37,43.41,1.0,True,aproximada
+I21,INTECAP zona 21,2000,U-Net,59.52,39.29,32.98,4.64,1.66,59.52,1.19,0.0,0.36,41.05,1.0,True,aproximada
+I21,INTECAP zona 21,2000,WorldCover,58.12,41.05,35.88,3.68,1.49,58.12,0.83,0.0,0.36,41.05,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",500,U-Net,98.65,1.35,1.35,0.0,0.0,98.65,0.0,0.0,0.1,2.56,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",500,WorldCover,97.58,1.72,1.51,0.08,0.13,97.58,0.61,0.09,0.1,2.56,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",1000,U-Net,97.34,2.66,2.65,0.01,0.0,97.34,0.0,0.0,0.12,5.1,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",1000,WorldCover,96.48,3.33,3.26,0.04,0.03,96.48,0.17,0.02,0.12,5.1,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",2000,U-Net,83.51,16.46,15.63,0.64,0.19,83.51,0.02,0.01,0.22,19.92,1.0,True,aproximada
+UM2,"Universidad Mariano Gálvez, zona 2",2000,WorldCover,82.29,17.52,16.92,0.58,0.02,82.29,0.19,0.01,0.22,19.92,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",500,U-Net,40.36,57.92,18.4,24.14,15.39,40.36,1.72,0.0,0.36,39.07,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",500,WorldCover,43.07,55.46,19.47,20.99,15.0,43.07,1.48,0.0,0.36,39.07,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",1000,U-Net,23.0,72.98,35.74,26.15,11.09,23.0,4.02,0.0,0.46,57.97,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",1000,WorldCover,26.27,71.73,37.64,24.15,9.94,26.27,2.0,0.0,0.46,57.97,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",2000,U-Net,33.0,60.46,28.56,24.02,7.88,33.0,3.9,2.63,0.38,48.22,1.0,True,aproximada
+UMV,"Universidad Mariano Gálvez, Villa Nueva",2000,WorldCover,33.79,61.19,31.67,22.27,7.25,33.79,2.55,2.47,0.38,48.22,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",500,U-Net,42.72,56.16,55.75,0.42,0.0,42.72,0.76,0.36,0.53,62.79,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",500,WorldCover,42.58,57.17,56.27,0.75,0.15,42.58,0.06,0.19,0.53,62.79,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",1000,U-Net,51.7,47.24,39.7,7.13,0.41,51.7,0.72,0.35,0.48,56.11,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",1000,WorldCover,50.54,48.9,41.92,6.04,0.94,50.54,0.43,0.13,0.48,56.11,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",2000,U-Net,49.91,49.71,40.68,8.8,0.24,49.91,0.26,0.12,0.49,58.49,1.0,True,aproximada
+URL,"Universidad Rafael Landívar, zona 16",2000,WorldCover,46.59,53.08,44.38,7.93,0.78,46.59,0.28,0.05,0.49,58.49,1.0,True,aproximada
