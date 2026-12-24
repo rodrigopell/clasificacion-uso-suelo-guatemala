@@ -1,0 +1,16 @@
+# Datos pesados: se quedan en Google Drive
+*.tif
+*.tiff
+*.pt
+*.pth
+*.zip
+*.SAFE/
+trabajo/
+datos_locales/
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
